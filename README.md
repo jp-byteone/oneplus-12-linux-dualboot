@@ -1,5 +1,7 @@
 # Android + FIDO2 LUKS(LVM) Linux Travel Workstation & Backup Phone: Research & Architecture Notes
 
+### NOTE: I don't yet have the hardware for this project, but when I do, I will update it with my progress. If anyone would like to help towards the cost of buying a used OnePlus 12 for this experiment, please consider my ["Buy Me a Coffee" link](https://buymeacoffee.com/jmp_0x0000) 
+
 ## 1. Concept & Storage Architecture
 
 ### Target Goal
@@ -131,3 +133,5 @@ Portable monitors (4–7 mm thin) are prone to **backpack torsion/pressure crack
 * **16" 2560×1600 Portable Monitor (ARZOPA Z1RC / UPERFECT):** ~£90–£110
 * **USB-C PD Hub + 90° Cable + FIDO2 Key + Folding Keyboard + EVA Sleeve:** ~£75
 * **Total Estimated Cost:** **~£355 – £405** for a complete 16GB RAM, 512GB UFS 4.0, 5G-enabled FIDO2-encrypted Linux workstation and Android backup phone.
+
+### The bottom line where portability is concerned: When traveling, one could take just their daily driver phone, the modified OnePlus 12, a dock with HDMI and a lightweight keyboard and mouse. A second phone easily fits inside a hotel safe (or could even be left with reception) whilst a LUKS2 encrypted Linux filesystem keeps data safe even if the phone were to be stolen or confiscated.
